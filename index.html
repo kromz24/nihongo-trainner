@@ -3,34 +3,220 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NihonGo Trainer - Personal Study Tool</title>
+    <title>NihonGo Trainer - 日本語学習システム</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Noto+Serif+JP:wght@700;900&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <div class="app-container">
-        <h1>NihonGo Trainer 🇯🇵</h1>
-        <p>Solusi belajar Hiragana & Katakana dari Nol.</p>
-        
-        <hr>
+    <div class="bg-pattern-seigaiha"></div>
+    <div class="bg-red-sun"></div>
 
-        <div id="hiragana-module">
-            <h2>Tebak Huruf Hiragana</h2>
-            
-            <div class="huruf-box" id="display-huruf">-</div>
+    <div class="main-wrapper">
+        <button id="btn-menu-toggle" class="btn-menu-toggle" aria-label="Buka menu">☰</button>
 
-            <div class="input-area">
-                <input type="text" id="input-romaji" placeholder="Ketik romaji (misal: a)..." autocomplete="off">
-                <button id="btn-cek">Cek Jawaban</button>
+        <aside class="sidebar-rpg" id="sidebar">
+            <div class="sidebar-header">
+                <div class="torii-roof"></div>
+                <h2>日本語トレーナー</h2>
+                <p>STUDY QUEST N5</p>
             </div>
+            <nav class="nav-modules">
+                <button id="nav-dashboard" class="btn-nav active">📊 概要 DASHBOARD</button>
+                <button id="nav-hiragana" class="btn-nav">🏮 平仮名 HIRAGANA</button>
+                <button id="nav-katakana" class="btn-nav">🥢 片仮名 KATAKANA</button>
+                <button id="nav-flashcard" class="btn-nav">🎴 単語 FLASHCARD</button>
+                <button id="nav-kanji" class="btn-nav">⚔️ 漢字 KANJI TRACKER</button>
+                <button id="nav-grammar" class="btn-nav">📖 文法 GRAMMAR</button>
+            </nav>
+        </aside>
 
-            <p id="pesan-feedback"></p>
-            <p id="skor-info">Skor Sesi Ini: <span id="skor-value">0</span></p>
-        </div>
+        <main class="content-area">
+
+            <section id="dashboard-module" class="module-section module-fade">
+                <h2 class="section-title">学習統計 / Dashboard Ringkasan</h2>
+                <div class="streak-box">
+                    <span class="streak-fire">🔥</span>
+                    <div>
+                        <div class="streak-count"><span id="stat-streak">0</span> Hari</div>
+                        <div class="streak-label">Streak Aktivitas Harian</div>
+                    </div>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card total-exp">
+                        <div class="stat-num" id="stat-score">0</div>
+                        <div class="stat-label">TOTAL ACCUMULATED XP</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num" id="stat-vocab">0</div>
+                        <div class="stat-label">KOSAKATA DIULAS (SRS)</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num" id="stat-kanji">0</div>
+                        <div class="stat-label">KANJI HAFAL <span id="stat-kanji-total" class="stat-sub"></span></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num" id="stat-grammar">0</div>
+                        <div class="stat-label">POLA GRAMMAR PAHAM <span id="stat-grammar-total" class="stat-sub"></span></div>
+                    </div>
+                </div>
+                <div class="dashboard-tips">
+                    <p>💡 <strong>Tips:</strong> Buka modul Flashcard tiap hari untuk menjaga jadwal ulasan SRS (Spaced Repetition) tetap efektif. Semakin sering kamu tandai "Hafal", semakin jarang kata itu muncul lagi.</p>
+                </div>
+            </section>
+
+            <section id="hiragana-module" class="module-section hidden module-fade">
+                <h2 class="section-title">平仮名クイズ / Hiragana Session</h2>
+                <div class="focus-box">
+                    <div class="session-stats-row">
+                        <span>🔥 Combo: <strong id="combo-hiragana">0</strong></span>
+                        <span>🎯 Akurasi: <strong id="akurasi-hiragana">100%</strong></span>
+                    </div>
+                    <div class="huruf-box" id="display-huruf">-</div>
+                    <div class="input-group">
+                        <input type="text" id="input-romaji" placeholder="Ketik romaji..." autocomplete="off">
+                        <button id="btn-cek">判定 STRIKE</button>
+                    </div>
+                    <p id="pesan-feedback"></p>
+                    <p class="xp-indicator">SESSION SCORE: <span id="skor-value">0</span> XP</p>
+                </div>
+            </section>
+
+            <section id="katakana-module" class="module-section hidden module-fade">
+                <h2 class="section-title">片仮名クイズ / Katakana Session</h2>
+                <div class="focus-box">
+                    <div class="session-stats-row">
+                        <span>🔥 Combo: <strong id="combo-katakana">0</strong></span>
+                        <span>🎯 Akurasi: <strong id="akurasi-katakana">100%</strong></span>
+                    </div>
+                    <div class="huruf-box" id="display-katakana">-</div>
+                    <div class="input-group">
+                        <input type="text" id="input-romaji-kata" placeholder="Ketik romaji..." autocomplete="off">
+                        <button id="btn-cek-kata">判定 STRIKE</button>
+                    </div>
+                    <p id="pesan-feedback-kata"></p>
+                    <p class="xp-indicator">SESSION SCORE: <span id="skor-value-kata">0</span> XP</p>
+                </div>
+            </section>
+
+            <section id="flashcard-module" class="module-section hidden module-fade">
+                <h2 class="section-title">単語カード / Spaced Repetition Flashcard</h2>
+                <div class="filter-toolbar">
+                    <input type="text" id="cari-vocab" class="input-cari" placeholder="🔍 Cari kosakata...">
+                    <select id="filter-kategori-vocab" class="select-filter">
+                        <option value="semua">Semua Kategori</option>
+                    </select>
+                    <span class="sisa-kartu">Sisa hari ini: <strong id="sisa-kartu-count">0</strong></span>
+                </div>
+                <div class="flashcard-wrapper">
+                    <div class="card-container" id="flashcard">
+                        <div class="card-front">
+                            <h3 id="card-kata">-</h3>
+                            <p class="hint-click">Klik kartu untuk membuka terjemahan</p>
+                        </div>
+                        <div class="card-back hidden" id="card-back-content">
+                            <h3 id="card-arti">-</h3>
+                            <p id="card-contoh" class="contoh-kalimat">-</p>
+                            <p id="card-terjemahan" class="terjemahan-kalimat">-</p>
+                        </div>
+                    </div>
+                    <div class="srs-actions hidden" id="srs-buttons">
+                        <button class="btn-srs btn-lupa" data-status="lupa">❌ Lupa (Ulang 1 Hari)</button>
+                        <button class="btn-srs btn-ragu" data-status="ragu">⚠️ Ragu (Ulang 3 Hari)</button>
+                        <button class="btn-srs btn-hafal" data-status="hafal">✅ Hafal (Ulang 7 Hari)</button>
+                    </div>
+                    <p id="flashcard-empty-msg" class="hidden perfection-msg">✨ Misi ulasan kosakata hari ini selesai! 今日はここまで！ 🎉</p>
+                </div>
+            </section>
+
+            <section id="kanji-module" class="module-section hidden module-fade">
+                <h2 class="section-title">漢字確認 / Kanji Tracker N5 Matrix</h2>
+                <div class="kanji-workspace">
+                    <div class="filter-toolbar">
+                        <input type="text" id="cari-kanji" class="input-cari" placeholder="🔍 Cari kanji, arti, atau bacaan...">
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-text-row">
+                            <strong>MASTERI PROGRESS KANJI</strong>
+                            <span id="kanji-progress-text">0 dari 0 Kanji</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div id="kanji-progress-fill" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                    <div id="kanji-grid" class="kanji-grid-container"></div>
+                </div>
+
+                <div id="kanji-modal" class="modal hidden">
+                    <div class="modal-content">
+                        <span id="close-modal" class="close">&times;</span>
+                        <h1 id="modal-kanji-char">-</h1>
+                        <div class="detail-jp-frame">
+                            <p><strong>ARTI:</strong> <span id="modal-kanji-arti">-</span></p>
+                            <p><strong>ONYOMI:</strong> <span id="modal-kanji-onyomi">-</span></p>
+                            <p><strong>KUNYOMI:</strong> <span id="modal-kanji-kunyomi">-</span></p>
+                        </div>
+                        <button id="btn-toggle-hafal" class="btn-hafal-kanji">TANDAI STATUS HAFAL</button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="grammar-module" class="module-section hidden module-fade">
+                <h2 class="section-title">文法ノート / Grammar N5 Notes</h2>
+                <div class="filter-toolbar">
+                    <input type="text" id="cari-grammar" class="input-cari" placeholder="🔍 Cari pola grammar...">
+                </div>
+                <div class="progress-container">
+                    <div class="progress-text-row">
+                        <strong>PROGRESS GRAMMAR</strong>
+                        <span id="grammar-progress-text">0 dari 0 Pola Dipahami</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div id="grammar-progress-fill" style="width: 0%;"></div>
+                    </div>
+                </div>
+                <div id="grammar-list" class="grammar-list-container"></div>
+
+                <div id="grammar-modal" class="modal hidden">
+                    <div class="modal-content modal-content-wide">
+                        <span id="close-grammar-modal" class="close">&times;</span>
+                        <h1 id="modal-grammar-pola" class="modal-grammar-title">-</h1>
+                        <p id="modal-grammar-penjelasan" class="modal-grammar-penjelasan">-</p>
+                        <div class="detail-jp-frame">
+                            <p><strong>CONTOH:</strong></p>
+                            <p id="modal-grammar-contoh" class="contoh-kalimat">-</p>
+                            <p id="modal-grammar-terjemahan" class="terjemahan-kalimat">-</p>
+                        </div>
+                        <button id="btn-toggle-paham" class="btn-hafal-kanji">TANDAI STATUS PAHAM</button>
+                    </div>
+                </div>
+            </section>
+
+        </main>
     </div>
 
     <script src="js/storage.js"></script>
     <script src="js/hiragana.js"></script>
+    <script src="js/katakana.js"></script>
+    <script src="js/flashcard.js"></script>
+    <script src="js/kanji.js"></script>
+    <script src="js/grammar.js"></script>
+    <script src="js/dashboard.js"></script>
     <script src="js/app.js"></script>
+    <script>
+        // Toggle sidebar untuk layar kecil / mobile
+        const btnMenuToggle = document.getElementById("btn-menu-toggle");
+        const sidebarEl = document.getElementById("sidebar");
+        if (btnMenuToggle && sidebarEl) {
+            btnMenuToggle.addEventListener("click", () => {
+                sidebarEl.classList.toggle("sidebar-open");
+            });
+            document.querySelectorAll(".btn-nav").forEach(btn => {
+                btn.addEventListener("click", () => sidebarEl.classList.remove("sidebar-open"));
+            });
+        }
+    </script>
 </body>
 </html>

@@ -1,0 +1,842 @@
+[
+    {
+        "id": "kan1",
+        "kanji": "一",
+        "arti": "Satu",
+        "onyomi": "ICHI, ITSU",
+        "kunyomi": "hito-tsu"
+    },
+    {
+        "id": "kan2",
+        "kanji": "二",
+        "arti": "Dua",
+        "onyomi": "NI, JI",
+        "kunyomi": "futa-tsu"
+    },
+    {
+        "id": "kan3",
+        "kanji": "三",
+        "arti": "Tiga",
+        "onyomi": "SAN",
+        "kunyomi": "mit-tsu"
+    },
+    {
+        "id": "kan4",
+        "kanji": "四",
+        "arti": "Empat",
+        "onyomi": "SHI",
+        "kunyomi": "yon, yot-tsu"
+    },
+    {
+        "id": "kan5",
+        "kanji": "五",
+        "arti": "Lima",
+        "onyomi": "GO",
+        "kunyomi": "itsu-tsu"
+    },
+    {
+        "id": "kan6",
+        "kanji": "六",
+        "arti": "Enam",
+        "onyomi": "ROKU",
+        "kunyomi": "mut-tsu"
+    },
+    {
+        "id": "kan7",
+        "kanji": "七",
+        "arti": "Tujuh",
+        "onyomi": "SHICHI",
+        "kunyomi": "nana, nana-tsu"
+    },
+    {
+        "id": "kan8",
+        "kanji": "八",
+        "arti": "Delapan",
+        "onyomi": "HACHI",
+        "kunyomi": "ya, yat-tsu"
+    },
+    {
+        "id": "kan9",
+        "kanji": "九",
+        "arti": "Sembilan",
+        "onyomi": "KYUU, KU",
+        "kunyomi": "kokono-tsu"
+    },
+    {
+        "id": "kan10",
+        "kanji": "十",
+        "arti": "Sepuluh",
+        "onyomi": "JUU",
+        "kunyomi": "too"
+    },
+    {
+        "id": "kan11",
+        "kanji": "百",
+        "arti": "Seratus",
+        "onyomi": "HYAKU",
+        "kunyomi": "-"
+    },
+    {
+        "id": "kan12",
+        "kanji": "千",
+        "arti": "Seribu",
+        "onyomi": "SEN",
+        "kunyomi": "chi"
+    },
+    {
+        "id": "kan13",
+        "kanji": "万",
+        "arti": "Sepuluh ribu",
+        "onyomi": "MAN, BAN",
+        "kunyomi": "-"
+    },
+    {
+        "id": "kan14",
+        "kanji": "円",
+        "arti": "Yen, lingkaran",
+        "onyomi": "EN",
+        "kunyomi": "maru-i"
+    },
+    {
+        "id": "kan15",
+        "kanji": "日",
+        "arti": "Hari, matahari",
+        "onyomi": "NICHI, JITSU",
+        "kunyomi": "hi, -ka, -bi"
+    },
+    {
+        "id": "kan16",
+        "kanji": "月",
+        "arti": "Bulan (waktu & langit)",
+        "onyomi": "GETSU, GATSU",
+        "kunyomi": "tsuki"
+    },
+    {
+        "id": "kan17",
+        "kanji": "火",
+        "arti": "Api",
+        "onyomi": "KA",
+        "kunyomi": "hi"
+    },
+    {
+        "id": "kan18",
+        "kanji": "水",
+        "arti": "Air",
+        "onyomi": "SUI",
+        "kunyomi": "mizu"
+    },
+    {
+        "id": "kan19",
+        "kanji": "木",
+        "arti": "Pohon, kayu",
+        "onyomi": "MOKU, BOKU",
+        "kunyomi": "ki"
+    },
+    {
+        "id": "kan20",
+        "kanji": "金",
+        "arti": "Emas, uang",
+        "onyomi": "KIN, KON",
+        "kunyomi": "kane"
+    },
+    {
+        "id": "kan21",
+        "kanji": "土",
+        "arti": "Tanah",
+        "onyomi": "DO, TO",
+        "kunyomi": "tsuchi"
+    },
+    {
+        "id": "kan22",
+        "kanji": "曜",
+        "arti": "Hari (dalam minggu)",
+        "onyomi": "YOU",
+        "kunyomi": "-"
+    },
+    {
+        "id": "kan23",
+        "kanji": "年",
+        "arti": "Tahun",
+        "onyomi": "NEN",
+        "kunyomi": "toshi"
+    },
+    {
+        "id": "kan24",
+        "kanji": "今",
+        "arti": "Sekarang",
+        "onyomi": "KON",
+        "kunyomi": "ima"
+    },
+    {
+        "id": "kan25",
+        "kanji": "週",
+        "arti": "Minggu (7 hari)",
+        "onyomi": "SHUU",
+        "kunyomi": "-"
+    },
+    {
+        "id": "kan26",
+        "kanji": "間",
+        "arti": "Selang, antara",
+        "onyomi": "KAN, KEN",
+        "kunyomi": "aida, ma"
+    },
+    {
+        "id": "kan27",
+        "kanji": "時",
+        "arti": "Jam, waktu",
+        "onyomi": "JI",
+        "kunyomi": "toki"
+    },
+    {
+        "id": "kan28",
+        "kanji": "半",
+        "arti": "Setengah",
+        "onyomi": "HAN",
+        "kunyomi": "naka-ba"
+    },
+    {
+        "id": "kan29",
+        "kanji": "分",
+        "arti": "Menit, bagian, paham",
+        "onyomi": "FUN, BUN",
+        "kunyomi": "wa-karu, wa-keru"
+    },
+    {
+        "id": "kan30",
+        "kanji": "先",
+        "arti": "Depan, sebelumnya",
+        "onyomi": "SEN",
+        "kunyomi": "saki"
+    },
+    {
+        "id": "kan31",
+        "kanji": "後",
+        "arti": "Sesudah, belakang",
+        "onyomi": "GO, KOU",
+        "kunyomi": "ato, ushi-ro, oku-reru"
+    },
+    {
+        "id": "kan32",
+        "kanji": "午",
+        "arti": "Tengah hari",
+        "onyomi": "GO",
+        "kunyomi": "-"
+    },
+    {
+        "id": "kan33",
+        "kanji": "人",
+        "arti": "Orang",
+        "onyomi": "JIN, NIN",
+        "kunyomi": "hito"
+    },
+    {
+        "id": "kan34",
+        "kanji": "男",
+        "arti": "Laki-laki",
+        "onyomi": "DAN, NAN",
+        "kunyomi": "otoko"
+    },
+    {
+        "id": "kan35",
+        "kanji": "女",
+        "arti": "Perempuan",
+        "onyomi": "JO, NYO",
+        "kunyomi": "onna"
+    },
+    {
+        "id": "kan36",
+        "kanji": "子",
+        "arti": "Anak",
+        "onyomi": "SHI, SU",
+        "kunyomi": "ko"
+    },
+    {
+        "id": "kan37",
+        "kanji": "父",
+        "arti": "Ayah",
+        "onyomi": "FU",
+        "kunyomi": "chichi"
+    },
+    {
+        "id": "kan38",
+        "kanji": "母",
+        "arti": "Ibu",
+        "onyomi": "BO",
+        "kunyomi": "haha"
+    },
+    {
+        "id": "kan39",
+        "kanji": "兄",
+        "arti": "Kakak laki-laki",
+        "onyomi": "KEI, KYOU",
+        "kunyomi": "ani"
+    },
+    {
+        "id": "kan40",
+        "kanji": "姉",
+        "arti": "Kakak perempuan",
+        "onyomi": "SHI",
+        "kunyomi": "ane"
+    },
+    {
+        "id": "kan41",
+        "kanji": "弟",
+        "arti": "Adik laki-laki",
+        "onyomi": "TEI, DAI",
+        "kunyomi": "otouto"
+    },
+    {
+        "id": "kan42",
+        "kanji": "妹",
+        "arti": "Adik perempuan",
+        "onyomi": "MAI",
+        "kunyomi": "imouto"
+    },
+    {
+        "id": "kan43",
+        "kanji": "友",
+        "arti": "Teman",
+        "onyomi": "YUU",
+        "kunyomi": "tomo"
+    },
+    {
+        "id": "kan44",
+        "kanji": "私",
+        "arti": "Saya, pribadi",
+        "onyomi": "SHI",
+        "kunyomi": "watashi, watakushi"
+    },
+    {
+        "id": "kan45",
+        "kanji": "名",
+        "arti": "Nama",
+        "onyomi": "MEI, MYOU",
+        "kunyomi": "na"
+    },
+    {
+        "id": "kan46",
+        "kanji": "前",
+        "arti": "Depan, sebelum",
+        "onyomi": "ZEN",
+        "kunyomi": "mae"
+    },
+    {
+        "id": "kan47",
+        "kanji": "彼",
+        "arti": "Dia (laki-laki)",
+        "onyomi": "HI",
+        "kunyomi": "kare"
+    },
+    {
+        "id": "kan48",
+        "kanji": "山",
+        "arti": "Gunung",
+        "onyomi": "SAN",
+        "kunyomi": "yama"
+    },
+    {
+        "id": "kan49",
+        "kanji": "川",
+        "arti": "Sungai",
+        "onyomi": "SEN",
+        "kunyomi": "kawa"
+    },
+    {
+        "id": "kan50",
+        "kanji": "天",
+        "arti": "Langit, surga",
+        "onyomi": "TEN",
+        "kunyomi": "-"
+    },
+    {
+        "id": "kan51",
+        "kanji": "気",
+        "arti": "Udara, semangat",
+        "onyomi": "KI, KE",
+        "kunyomi": "-"
+    },
+    {
+        "id": "kan52",
+        "kanji": "雨",
+        "arti": "Hujan",
+        "onyomi": "U",
+        "kunyomi": "ame"
+    },
+    {
+        "id": "kan53",
+        "kanji": "空",
+        "arti": "Langit, kosong",
+        "onyomi": "KUU",
+        "kunyomi": "sora, a-ku, a-keru"
+    },
+    {
+        "id": "kan54",
+        "kanji": "石",
+        "arti": "Batu",
+        "onyomi": "SEKI",
+        "kunyomi": "ishi"
+    },
+    {
+        "id": "kan55",
+        "kanji": "花",
+        "arti": "Bunga",
+        "onyomi": "KA",
+        "kunyomi": "hana"
+    },
+    {
+        "id": "kan56",
+        "kanji": "上",
+        "arti": "Atas",
+        "onyomi": "JOU",
+        "kunyomi": "ue, a-garu, nobo-ru"
+    },
+    {
+        "id": "kan57",
+        "kanji": "下",
+        "arti": "Bawah",
+        "onyomi": "KA, GE",
+        "kunyomi": "shita, sa-garu, kuda-ru"
+    },
+    {
+        "id": "kan58",
+        "kanji": "中",
+        "arti": "Tengah, dalam",
+        "onyomi": "CHUU",
+        "kunyomi": "naka"
+    },
+    {
+        "id": "kan59",
+        "kanji": "外",
+        "arti": "Luar",
+        "onyomi": "GAI, GE",
+        "kunyomi": "soto, hoka"
+    },
+    {
+        "id": "kan60",
+        "kanji": "左",
+        "arti": "Kiri",
+        "onyomi": "SA",
+        "kunyomi": "hidari"
+    },
+    {
+        "id": "kan61",
+        "kanji": "右",
+        "arti": "Kanan",
+        "onyomi": "U, YUU",
+        "kunyomi": "migi"
+    },
+    {
+        "id": "kan62",
+        "kanji": "内",
+        "arti": "Dalam",
+        "onyomi": "NAI",
+        "kunyomi": "uchi"
+    },
+    {
+        "id": "kan63",
+        "kanji": "東",
+        "arti": "Timur",
+        "onyomi": "TOU",
+        "kunyomi": "higashi"
+    },
+    {
+        "id": "kan64",
+        "kanji": "西",
+        "arti": "Barat",
+        "onyomi": "SEI, SAI",
+        "kunyomi": "nishi"
+    },
+    {
+        "id": "kan65",
+        "kanji": "南",
+        "arti": "Selatan",
+        "onyomi": "NAN",
+        "kunyomi": "minami"
+    },
+    {
+        "id": "kan66",
+        "kanji": "北",
+        "arti": "Utara",
+        "onyomi": "HOKU",
+        "kunyomi": "kita"
+    },
+    {
+        "id": "kan67",
+        "kanji": "国",
+        "arti": "Negara",
+        "onyomi": "KOKU",
+        "kunyomi": "kuni"
+    },
+    {
+        "id": "kan68",
+        "kanji": "道",
+        "arti": "Jalan",
+        "onyomi": "DOU",
+        "kunyomi": "michi"
+    },
+    {
+        "id": "kan69",
+        "kanji": "行",
+        "arti": "Pergi, melakukan",
+        "onyomi": "KOU, GYOU",
+        "kunyomi": "i-ku, okona-u"
+    },
+    {
+        "id": "kan70",
+        "kanji": "来",
+        "arti": "Datang",
+        "onyomi": "RAI",
+        "kunyomi": "ku-ru, ki-ta"
+    },
+    {
+        "id": "kan71",
+        "kanji": "出",
+        "arti": "Keluar",
+        "onyomi": "SHUTSU",
+        "kunyomi": "de-ru, da-su"
+    },
+    {
+        "id": "kan72",
+        "kanji": "入",
+        "arti": "Masuk",
+        "onyomi": "NYUU",
+        "kunyomi": "hai-ru, i-reru"
+    },
+    {
+        "id": "kan73",
+        "kanji": "立",
+        "arti": "Berdiri",
+        "onyomi": "RITSU",
+        "kunyomi": "ta-tsu"
+    },
+    {
+        "id": "kan74",
+        "kanji": "見",
+        "arti": "Melihat",
+        "onyomi": "KEN",
+        "kunyomi": "mi-ru"
+    },
+    {
+        "id": "kan75",
+        "kanji": "聞",
+        "arti": "Mendengar, bertanya",
+        "onyomi": "BUN, MON",
+        "kunyomi": "ki-ku"
+    },
+    {
+        "id": "kan76",
+        "kanji": "言",
+        "arti": "Berkata",
+        "onyomi": "GEN, GON",
+        "kunyomi": "i-u"
+    },
+    {
+        "id": "kan77",
+        "kanji": "話",
+        "arti": "Berbicara, cerita",
+        "onyomi": "WA",
+        "kunyomi": "hana-su, hanashi"
+    },
+    {
+        "id": "kan78",
+        "kanji": "読",
+        "arti": "Membaca",
+        "onyomi": "DOKU",
+        "kunyomi": "yo-mu"
+    },
+    {
+        "id": "kan79",
+        "kanji": "書",
+        "arti": "Menulis",
+        "onyomi": "SHO",
+        "kunyomi": "ka-ku"
+    },
+    {
+        "id": "kan80",
+        "kanji": "買",
+        "arti": "Membeli",
+        "onyomi": "BAI",
+        "kunyomi": "ka-u"
+    },
+    {
+        "id": "kan81",
+        "kanji": "食",
+        "arti": "Makan",
+        "onyomi": "SHOKU",
+        "kunyomi": "ta-beru, ku-u"
+    },
+    {
+        "id": "kan82",
+        "kanji": "飲",
+        "arti": "Minum",
+        "onyomi": "IN",
+        "kunyomi": "no-mu"
+    },
+    {
+        "id": "kan83",
+        "kanji": "会",
+        "arti": "Bertemu",
+        "onyomi": "KAI, E",
+        "kunyomi": "a-u"
+    },
+    {
+        "id": "kan84",
+        "kanji": "休",
+        "arti": "Istirahat, libur",
+        "onyomi": "KYUU",
+        "kunyomi": "yasu-mu"
+    },
+    {
+        "id": "kan85",
+        "kanji": "大",
+        "arti": "Besar",
+        "onyomi": "DAI, TAI",
+        "kunyomi": "oo-kii"
+    },
+    {
+        "id": "kan86",
+        "kanji": "小",
+        "arti": "Kecil",
+        "onyomi": "SHOU",
+        "kunyomi": "chii-sai"
+    },
+    {
+        "id": "kan87",
+        "kanji": "多",
+        "arti": "Banyak",
+        "onyomi": "TA",
+        "kunyomi": "oo-i"
+    },
+    {
+        "id": "kan88",
+        "kanji": "少",
+        "arti": "Sedikit",
+        "onyomi": "SHOU",
+        "kunyomi": "suku-nai, suko-shi"
+    },
+    {
+        "id": "kan89",
+        "kanji": "高",
+        "arti": "Tinggi, mahal",
+        "onyomi": "KOU",
+        "kunyomi": "taka-i"
+    },
+    {
+        "id": "kan90",
+        "kanji": "安",
+        "arti": "Murah, aman",
+        "onyomi": "AN",
+        "kunyomi": "yasu-i"
+    },
+    {
+        "id": "kan91",
+        "kanji": "長",
+        "arti": "Panjang",
+        "onyomi": "CHOU",
+        "kunyomi": "naga-i"
+    },
+    {
+        "id": "kan92",
+        "kanji": "短",
+        "arti": "Pendek",
+        "onyomi": "TAN",
+        "kunyomi": "mijika-i"
+    },
+    {
+        "id": "kan93",
+        "kanji": "新",
+        "arti": "Baru",
+        "onyomi": "SHIN",
+        "kunyomi": "atara-shii"
+    },
+    {
+        "id": "kan94",
+        "kanji": "古",
+        "arti": "Lama, kuno",
+        "onyomi": "KO",
+        "kunyomi": "furu-i"
+    },
+    {
+        "id": "kan95",
+        "kanji": "白",
+        "arti": "Putih",
+        "onyomi": "HAKU",
+        "kunyomi": "shiro, shiro-i"
+    },
+    {
+        "id": "kan96",
+        "kanji": "黒",
+        "arti": "Hitam",
+        "onyomi": "KOKU",
+        "kunyomi": "kuro, kuro-i"
+    },
+    {
+        "id": "kan97",
+        "kanji": "赤",
+        "arti": "Merah",
+        "onyomi": "SEKI",
+        "kunyomi": "aka, aka-i"
+    },
+    {
+        "id": "kan98",
+        "kanji": "青",
+        "arti": "Biru",
+        "onyomi": "SEI",
+        "kunyomi": "ao, ao-i"
+    },
+    {
+        "id": "kan99",
+        "kanji": "早",
+        "arti": "Awal, cepat",
+        "onyomi": "SOU",
+        "kunyomi": "haya-i"
+    },
+    {
+        "id": "kan100",
+        "kanji": "学",
+        "arti": "Belajar, ilmu",
+        "onyomi": "GAKU",
+        "kunyomi": "mana-bu"
+    },
+    {
+        "id": "kan101",
+        "kanji": "校",
+        "arti": "Sekolah",
+        "onyomi": "KOU",
+        "kunyomi": "-"
+    },
+    {
+        "id": "kan102",
+        "kanji": "生",
+        "arti": "Hidup, lahir, murid",
+        "onyomi": "SEI, SHOU",
+        "kunyomi": "i-kiru, u-mareru, nama"
+    },
+    {
+        "id": "kan103",
+        "kanji": "車",
+        "arti": "Mobil, kendaraan",
+        "onyomi": "SHA",
+        "kunyomi": "kuruma"
+    },
+    {
+        "id": "kan104",
+        "kanji": "電",
+        "arti": "Listrik",
+        "onyomi": "DEN",
+        "kunyomi": "-"
+    },
+    {
+        "id": "kan105",
+        "kanji": "語",
+        "arti": "Bahasa",
+        "onyomi": "GO",
+        "kunyomi": "kata-ru"
+    },
+    {
+        "id": "kan106",
+        "kanji": "文",
+        "arti": "Kalimat, tulisan",
+        "onyomi": "BUN, MON",
+        "kunyomi": "fumi"
+    },
+    {
+        "id": "kan107",
+        "kanji": "字",
+        "arti": "Huruf",
+        "onyomi": "JI",
+        "kunyomi": "aza"
+    },
+    {
+        "id": "kan108",
+        "kanji": "本",
+        "arti": "Buku, asal",
+        "onyomi": "HON",
+        "kunyomi": "moto"
+    },
+    {
+        "id": "kan109",
+        "kanji": "社",
+        "arti": "Perusahaan, kuil",
+        "onyomi": "SHA",
+        "kunyomi": "yashiro"
+    },
+    {
+        "id": "kan110",
+        "kanji": "員",
+        "arti": "Anggota",
+        "onyomi": "IN",
+        "kunyomi": "-"
+    },
+    {
+        "id": "kan111",
+        "kanji": "何",
+        "arti": "Apa",
+        "onyomi": "KA",
+        "kunyomi": "nani, nan"
+    },
+    {
+        "id": "kan112",
+        "kanji": "耳",
+        "arti": "Telinga",
+        "onyomi": "JI",
+        "kunyomi": "mimi"
+    },
+    {
+        "id": "kan113",
+        "kanji": "目",
+        "arti": "Mata",
+        "onyomi": "MOKU",
+        "kunyomi": "me"
+    },
+    {
+        "id": "kan114",
+        "kanji": "手",
+        "arti": "Tangan",
+        "onyomi": "SHU",
+        "kunyomi": "te"
+    },
+    {
+        "id": "kan115",
+        "kanji": "足",
+        "arti": "Kaki, cukup",
+        "onyomi": "SOKU",
+        "kunyomi": "ashi, ta-riru"
+    },
+    {
+        "id": "kan116",
+        "kanji": "口",
+        "arti": "Mulut",
+        "onyomi": "KOU, KU",
+        "kunyomi": "kuchi"
+    },
+    {
+        "id": "kan117",
+        "kanji": "力",
+        "arti": "Tenaga",
+        "onyomi": "RYOKU, RIKI",
+        "kunyomi": "chikara"
+    },
+    {
+        "id": "kan118",
+        "kanji": "好",
+        "arti": "Suka",
+        "onyomi": "KOU",
+        "kunyomi": "su-ku, kono-mu"
+    },
+    {
+        "id": "kan119",
+        "kanji": "近",
+        "arti": "Dekat",
+        "onyomi": "KIN",
+        "kunyomi": "chika-i"
+    },
+    {
+        "id": "kan120",
+        "kanji": "遠",
+        "arti": "Jauh",
+        "onyomi": "EN",
+        "kunyomi": "too-i"
+    }
+]

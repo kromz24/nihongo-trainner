@@ -1,0 +1,233 @@
+[
+    {
+        "id": "g1",
+        "pola": "A は B です",
+        "penjelasan": "Untuk menyatakan 'A adalah B'. Struktur kalimat paling dasar dalam bahasa Jepang.",
+        "contohKalimat": "<ruby>私<rt>わたし</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby>です。",
+        "terjemahan": "Saya adalah mahasiswa."
+    },
+    {
+        "id": "g2",
+        "pola": "A は B ではありません",
+        "penjelasan": "Bentuk negatif dari 'A wa B desu'. 'ではありません' bisa disingkat jadi 'じゃありません' saat bicara santai.",
+        "contohKalimat": "これは<ruby>本<rt>ほん</rt></ruby>ではありません。",
+        "terjemahan": "Ini bukan buku."
+    },
+    {
+        "id": "g3",
+        "pola": "A は B ですか",
+        "penjelasan": "Bentuk tanya, cukup tambahkan partikel 'か' di akhir kalimat 'desu'.",
+        "contohKalimat": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>先生<rt>せんせい</rt></ruby>ですか。",
+        "terjemahan": "Apakah Tuan Tanaka seorang guru?"
+    },
+    {
+        "id": "g4",
+        "pola": "A の B",
+        "penjelasan": "Partikel 'の' menghubungkan dua kata benda, mirip 'kepunyaan' atau 'penjelas' (B miliknya A / B dari jenis A).",
+        "contohKalimat": "これは<ruby>私<rt>わたし</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>です。",
+        "terjemahan": "Ini buku milik saya."
+    },
+    {
+        "id": "g5",
+        "pola": "これ/それ/あれ",
+        "penjelasan": "'Kore' (ini, dekat pembicara), 'Sore' (itu, dekat lawan bicara), 'Are' (itu, jauh dari keduanya).",
+        "contohKalimat": "あれは<ruby>山<rt>やま</rt></ruby>です。",
+        "terjemahan": "Itu (jauh) adalah gunung."
+    },
+    {
+        "id": "g6",
+        "pola": "ここ/そこ/あそこ",
+        "penjelasan": "Penunjuk tempat: 'Koko' (di sini), 'Soko' (di situ), 'Asoko' (di sana).",
+        "contohKalimat": "トイレはあそこです。",
+        "terjemahan": "Toiletnya ada di sana."
+    },
+    {
+        "id": "g7",
+        "pola": "〜があります / います",
+        "penjelasan": "'あります' untuk benda mati/tumbuhan, 'います' untuk makhluk hidup (orang/hewan). Menyatakan keberadaan.",
+        "contohKalimat": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>があります。",
+        "terjemahan": "Di atas meja ada buku."
+    },
+    {
+        "id": "g8",
+        "pola": "〜がほしいです",
+        "penjelasan": "Menyatakan keinginan memiliki sesuatu. Hanya digunakan untuk kata benda.",
+        "contohKalimat": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>鞄<rt>かばん</rt></ruby>がほしいです。",
+        "terjemahan": "Saya ingin (memiliki) tas baru."
+    },
+    {
+        "id": "g9",
+        "pola": "動詞ます形",
+        "penjelasan": "Bentuk sopan kata kerja (masu-kei), digunakan dalam percakapan formal untuk kejadian sekarang/akan datang.",
+        "contohKalimat": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+        "terjemahan": "Saya belajar bahasa Jepang setiap hari."
+    },
+    {
+        "id": "g10",
+        "pola": "動詞ません",
+        "penjelasan": "Bentuk negatif sopan dari kata kerja, menyatakan tidak melakukan sesuatu.",
+        "contohKalimat": "<ruby>朝<rt>あさ</rt></ruby><ruby>ご飯<rt>ごはん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べません。",
+        "terjemahan": "Saya tidak makan sarapan."
+    },
+    {
+        "id": "g11",
+        "pola": "動詞ました",
+        "penjelasan": "Bentuk lampau sopan dari kata kerja, menyatakan sudah melakukan sesuatu.",
+        "contohKalimat": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ました。",
+        "terjemahan": "Kemarin, saya sudah menonton film."
+    },
+    {
+        "id": "g12",
+        "pola": "動詞ませんでした",
+        "penjelasan": "Bentuk negatif lampau sopan, menyatakan tidak melakukan sesuatu di masa lalu.",
+        "contohKalimat": "<ruby>今朝<rt>けさ</rt></ruby>、<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みませんでした。",
+        "terjemahan": "Tadi pagi, saya tidak membaca koran."
+    },
+    {
+        "id": "g13",
+        "pola": "〜たいです",
+        "penjelasan": "Menyatakan keinginan melakukan suatu tindakan (dari bentuk ます, ganti 'ます' jadi 'たい').",
+        "contohKalimat": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きたいです。",
+        "terjemahan": "Saya ingin pergi ke Jepang."
+    },
+    {
+        "id": "g14",
+        "pola": "〜ませんか",
+        "penjelasan": "Digunakan untuk mengajak seseorang melakukan sesuatu, mirip 'Ayo...?'.",
+        "contohKalimat": "<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ませんか。",
+        "terjemahan": "Mau nonton film bersama-sama?"
+    },
+    {
+        "id": "g15",
+        "pola": "〜ましょう",
+        "penjelasan": "Mengajak melakukan sesuatu dengan nada lebih pasti, mirip 'Ayo kita...'.",
+        "contohKalimat": "<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>行<rt>い</rt></ruby>きましょう。",
+        "terjemahan": "Ayo kita pergi bersama."
+    },
+    {
+        "id": "g16",
+        "pola": "〜で (partikel alat/tempat)",
+        "penjelasan": "Partikel 'de' menunjukkan alat/cara melakukan sesuatu, atau tempat terjadinya suatu aktivitas.",
+        "contohKalimat": "バスで<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+        "terjemahan": "Saya pergi ke sekolah naik bus."
+    },
+    {
+        "id": "g17",
+        "pola": "〜に (partikel waktu/tujuan)",
+        "penjelasan": "Partikel 'ni' menunjukkan waktu spesifik terjadinya sesuatu, atau arah/tujuan.",
+        "contohKalimat": "<ruby>七時<rt>しちじ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。",
+        "terjemahan": "Saya bangun jam 7."
+    },
+    {
+        "id": "g18",
+        "pola": "〜へ (partikel arah)",
+        "penjelasan": "Partikel 'e' (ditulis へ, dibaca 'e') menunjukkan arah tujuan perpindahan.",
+        "contohKalimat": "<ruby>東京<rt>とうきょう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+        "terjemahan": "Saya pergi ke Tokyo."
+    },
+    {
+        "id": "g19",
+        "pola": "〜を (partikel objek)",
+        "penjelasan": "Partikel 'wo' (ditulis を) menandai objek langsung dari suatu kata kerja.",
+        "contohKalimat": "<ruby>水<rt>みず</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みます。",
+        "terjemahan": "Saya minum air."
+    },
+    {
+        "id": "g20",
+        "pola": "〜と (bersama / dan)",
+        "penjelasan": "Partikel 'to' berarti 'dan' (untuk daftar lengkap) atau 'bersama dengan' (seseorang).",
+        "contohKalimat": "<ruby>友達<rt>ともだち</rt></ruby>と<ruby>公園<rt>こうえん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+        "terjemahan": "Saya pergi ke taman bersama teman."
+    },
+    {
+        "id": "g21",
+        "pola": "〜も (juga)",
+        "penjelasan": "Partikel 'mo' berarti 'juga', menggantikan partikel は/が/を pada kalimat sebelumnya.",
+        "contohKalimat": "<ruby>私<rt>わたし</rt></ruby>も<ruby>学生<rt>がくせい</rt></ruby>です。",
+        "terjemahan": "Saya juga mahasiswa."
+    },
+    {
+        "id": "g22",
+        "pola": "形容詞い + 名詞",
+        "penjelasan": "Kata sifat-i (berakhiran 'i') langsung menempel di depan kata benda tanpa partikel tambahan.",
+        "contohKalimat": "これは<ruby>面白<rt>おもしろ</rt></ruby>い<ruby>本<rt>ほん</rt></ruby>です。",
+        "terjemahan": "Ini adalah buku yang menarik."
+    },
+    {
+        "id": "g23",
+        "pola": "形容詞な + 名詞",
+        "penjelasan": "Kata sifat-na butuh partikel 'な' sebelum menempel di kata benda.",
+        "contohKalimat": "ここは<ruby>静<rt>しず</rt></ruby>かな<ruby>公園<rt>こうえん</rt></ruby>です。",
+        "terjemahan": "Ini adalah taman yang tenang."
+    },
+    {
+        "id": "g24",
+        "pola": "形容詞い の否定 (〜くないです)",
+        "penjelasan": "Bentuk negatif kata sifat-i: hapus 'い' terakhir, tambahkan 'くないです'.",
+        "contohKalimat": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>高<rt>たか</rt></ruby>くないです。",
+        "terjemahan": "Buku ini tidak mahal."
+    },
+    {
+        "id": "g25",
+        "pola": "形容詞な の否定 (〜じゃないです)",
+        "penjelasan": "Bentuk negatif kata sifat-na: tambahkan 'じゃないです' atau 'ではないです' langsung setelah kata sifat.",
+        "contohKalimat": "ここは<ruby>静<rt>しず</rt></ruby>かじゃないです。",
+        "terjemahan": "Di sini tidak tenang."
+    },
+    {
+        "id": "g26",
+        "pola": "〜てください",
+        "penjelasan": "Meminta seseorang melakukan sesuatu dengan sopan, dari bentuk-te kata kerja + ください.",
+        "contohKalimat": "ここに<ruby>名前<rt>なまえ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いてください。",
+        "terjemahan": "Tolong tulis nama di sini."
+    },
+    {
+        "id": "g27",
+        "pola": "〜ないでください",
+        "penjelasan": "Meminta seseorang untuk TIDAK melakukan sesuatu, bentuk negatif dari 〜てください.",
+        "contohKalimat": "ここで<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>らないでください。",
+        "terjemahan": "Tolong jangan mengambil foto di sini."
+    },
+    {
+        "id": "g28",
+        "pola": "〜ている",
+        "penjelasan": "Menyatakan tindakan sedang berlangsung, atau kondisi hasil dari suatu tindakan (bentuk-te + いる).",
+        "contohKalimat": "<ruby>今<rt>いま</rt></ruby>、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っています。",
+        "terjemahan": "Sekarang sedang hujan."
+    },
+    {
+        "id": "g29",
+        "pola": "〜から〜まで",
+        "penjelasan": "Menyatakan rentang, 'kara' (dari) sampai 'made' (sampai), untuk waktu atau tempat.",
+        "contohKalimat": "<ruby>九時<rt>くじ</rt></ruby>から<ruby>五時<rt>ごじ</rt></ruby>まで<ruby>働<rt>はたら</rt></ruby>きます。",
+        "terjemahan": "Saya bekerja dari jam 9 sampai jam 5."
+    },
+    {
+        "id": "g30",
+        "pola": "〜ながら",
+        "penjelasan": "Menyatakan dua kegiatan dilakukan secara bersamaan oleh satu orang, dari bentuk-masu (tanpa masu) + ながら.",
+        "contohKalimat": "<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きながら<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+        "terjemahan": "Saya belajar sambil mendengarkan musik."
+    },
+    {
+        "id": "g31",
+        "pola": "〜ことができます",
+        "penjelasan": "Menyatakan kemampuan atau kemungkinan untuk melakukan sesuatu, dari kata kerja bentuk kamus + ことができます.",
+        "contohKalimat": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>話<rt>はな</rt></ruby>すことができます。",
+        "terjemahan": "Dia bisa berbicara bahasa Jepang."
+    },
+    {
+        "id": "g32",
+        "pola": "なぜ／どうして",
+        "penjelasan": "Kata tanya untuk menanyakan alasan, artinya 'mengapa'.",
+        "contohKalimat": "どうして<ruby>学校<rt>がっこう</rt></ruby>を<ruby>休<rt>やす</rt></ruby>みましたか。",
+        "terjemahan": "Mengapa kamu tidak masuk sekolah?"
+    },
+    {
+        "id": "g33",
+        "pola": "〜ので",
+        "penjelasan": "Menyatakan sebab-akibat secara halus, lebih sopan daripada 'から'.",
+        "contohKalimat": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っているので、うちにいます。",
+        "terjemahan": "Karena sedang hujan, saya di rumah saja."
+    }
+]

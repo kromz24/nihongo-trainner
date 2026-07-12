@@ -1,0 +1,587 @@
+[
+    {
+        "id": "k1",
+        "kata": "先生",
+        "furigana": "せんせい",
+        "arti": "Guru / Dosen",
+        "kategori": "Orang",
+        "contohKalimat": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>です。",
+        "terjemahan": "Pak Tanaka adalah guru bahasa Jepang."
+    },
+    {
+        "id": "k2",
+        "kata": "学生",
+        "furigana": "がくせい",
+        "arti": "Mahasiswa / Siswa",
+        "kategori": "Orang",
+        "contohKalimat": "<ruby>私<rt>わたし</rt></ruby>は<ruby>大学<rt>だいがく</rt></ruby>の<ruby>学生<rt>がくせい</rt></ruby>です。",
+        "terjemahan": "Saya adalah mahasiswa universitas."
+    },
+    {
+        "id": "k3",
+        "kata": "友達",
+        "furigana": "ともだち",
+        "arti": "Teman",
+        "kategori": "Orang",
+        "contohKalimat": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>の<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>友達<rt>ともだち</rt></ruby>です。",
+        "terjemahan": "Dia adalah teman berharga saya."
+    },
+    {
+        "id": "k4",
+        "kata": "家族",
+        "furigana": "かぞく",
+        "arti": "Keluarga",
+        "kategori": "Orang",
+        "contohKalimat": "<ruby>私<rt>わたし</rt></ruby>の<ruby>家族<rt>かぞく</rt></ruby>は<ruby>四人<rt>よにん</rt></ruby>です。",
+        "terjemahan": "Keluarga saya berjumlah empat orang."
+    },
+    {
+        "id": "k5",
+        "kata": "会社員",
+        "furigana": "かいしゃいん",
+        "arti": "Karyawan perusahaan",
+        "kategori": "Orang",
+        "contohKalimat": "<ruby>兄<rt>あに</rt></ruby>は<ruby>会社員<rt>かいしゃいん</rt></ruby>です。",
+        "terjemahan": "Kakak laki-laki saya adalah karyawan perusahaan."
+    },
+    {
+        "id": "k6",
+        "kata": "本",
+        "furigana": "ほん",
+        "arti": "Buku",
+        "kategori": "Benda",
+        "contohKalimat": "これは<ruby>面白<rt>おもしろ</rt></ruby>い<ruby>本<rt>ほん</rt></ruby>です。",
+        "terjemahan": "Ini adalah buku yang menarik."
+    },
+    {
+        "id": "k7",
+        "kata": "車",
+        "furigana": "くるま",
+        "arti": "Mobil",
+        "kategori": "Benda",
+        "contohKalimat": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>車<rt>くるま</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。",
+        "terjemahan": "Saya membeli mobil baru."
+    },
+    {
+        "id": "k8",
+        "kata": "時計",
+        "furigana": "とけい",
+        "arti": "Jam",
+        "kategori": "Benda",
+        "contohKalimat": "この<ruby>時計<rt>とけい</rt></ruby>は<ruby>高<rt>たか</rt></ruby>いです。",
+        "terjemahan": "Jam ini mahal."
+    },
+    {
+        "id": "k9",
+        "kata": "鞄",
+        "furigana": "かばん",
+        "arti": "Tas",
+        "kategori": "Benda",
+        "contohKalimat": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>鞄<rt>かばん</rt></ruby>が<ruby>欲<rt>ほ</rt></ruby>しいです。",
+        "terjemahan": "Saya ingin tas baru."
+    },
+    {
+        "id": "k10",
+        "kata": "傘",
+        "furigana": "かさ",
+        "arti": "Payung",
+        "kategori": "Benda",
+        "contohKalimat": "<ruby>雨<rt>あめ</rt></ruby>ですから、<ruby>傘<rt>かさ</rt></ruby>を<ruby>持<rt>も</rt></ruby>っていきます。",
+        "terjemahan": "Karena hujan, saya membawa payung."
+    },
+    {
+        "id": "k11",
+        "kata": "水",
+        "furigana": "みず",
+        "arti": "Air",
+        "kategori": "Benda",
+        "contohKalimat": "<ruby>冷<rt>つめ</rt></ruby>たい<ruby>水<rt>みず</rt></ruby>が<ruby>欲<rt>ほ</rt></ruby>しいです。",
+        "terjemahan": "Saya ingin air dingin."
+    },
+    {
+        "id": "k12",
+        "kata": "お茶",
+        "furigana": "おちゃ",
+        "arti": "Teh",
+        "kategori": "Makanan",
+        "contohKalimat": "<ruby>毎朝<rt>まいあさ</rt></ruby>お<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みます。",
+        "terjemahan": "Saya minum teh setiap pagi."
+    },
+    {
+        "id": "k13",
+        "kata": "ご飯",
+        "furigana": "ごはん",
+        "arti": "Nasi / makanan",
+        "kategori": "Makanan",
+        "contohKalimat": "<ruby>朝<rt>あさ</rt></ruby><ruby>ご飯<rt>ごはん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べました。",
+        "terjemahan": "Saya sudah makan sarapan."
+    },
+    {
+        "id": "k14",
+        "kata": "パン",
+        "furigana": "パン",
+        "arti": "Roti",
+        "kategori": "Makanan",
+        "contohKalimat": "<ruby>朝<rt>あさ</rt></ruby><ruby>ご飯<rt>ごはん</rt></ruby>にパンを<ruby>食<rt>た</rt></ruby>べます。",
+        "terjemahan": "Saya makan roti untuk sarapan."
+    },
+    {
+        "id": "k15",
+        "kata": "魚",
+        "furigana": "さかな",
+        "arti": "Ikan",
+        "kategori": "Makanan",
+        "contohKalimat": "<ruby>魚<rt>さかな</rt></ruby>より<ruby>肉<rt>にく</rt></ruby>のほうが<ruby>好<rt>す</rt></ruby>きです。",
+        "terjemahan": "Saya lebih suka daging daripada ikan."
+    },
+    {
+        "id": "k16",
+        "kata": "肉",
+        "furigana": "にく",
+        "arti": "Daging",
+        "kategori": "Makanan",
+        "contohKalimat": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>晩<rt>ばん</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>は<ruby>肉<rt>にく</rt></ruby>です。",
+        "terjemahan": "Makan malam hari ini adalah daging."
+    },
+    {
+        "id": "k17",
+        "kata": "野菜",
+        "furigana": "やさい",
+        "arti": "Sayur",
+        "kategori": "Makanan",
+        "contohKalimat": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>野菜<rt>やさい</rt></ruby>を<ruby>食<rt>た</rt></ruby>べてください。",
+        "terjemahan": "Tolong makan sayur setiap hari."
+    },
+    {
+        "id": "k18",
+        "kata": "果物",
+        "furigana": "くだもの",
+        "arti": "Buah",
+        "kategori": "Makanan",
+        "contohKalimat": "<ruby>果物<rt>くだもの</rt></ruby>の<ruby>中<rt>なか</rt></ruby>でりんごが<ruby>一番<rt>いちばん</rt></ruby><ruby>好<rt>す</rt></ruby>きです。",
+        "terjemahan": "Dari semua buah, saya paling suka apel."
+    },
+    {
+        "id": "k19",
+        "kata": "学校",
+        "furigana": "がっこう",
+        "arti": "Sekolah",
+        "kategori": "Tempat",
+        "contohKalimat": "<ruby>学校<rt>がっこう</rt></ruby>は<ruby>八時<rt>はちじ</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まります。",
+        "terjemahan": "Sekolah dimulai jam 8."
+    },
+    {
+        "id": "k20",
+        "kata": "大学",
+        "furigana": "だいがく",
+        "arti": "Universitas",
+        "kategori": "Tempat",
+        "contohKalimat": "<ruby>兄<rt>あに</rt></ruby>は<ruby>大学<rt>だいがく</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>しています。",
+        "terjemahan": "Kakak laki-laki saya sedang belajar di universitas."
+    },
+    {
+        "id": "k21",
+        "kata": "病院",
+        "furigana": "びょういん",
+        "arti": "Rumah sakit",
+        "kategori": "Tempat",
+        "contohKalimat": "<ruby>病院<rt>びょういん</rt></ruby>は<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くにあります。",
+        "terjemahan": "Rumah sakit ada di dekat stasiun."
+    },
+    {
+        "id": "k22",
+        "kata": "駅",
+        "furigana": "えき",
+        "arti": "Stasiun",
+        "kategori": "Tempat",
+        "contohKalimat": "<ruby>駅<rt>えき</rt></ruby>まで<ruby>歩<rt>ある</rt></ruby>いて<ruby>五分<rt>ごふん</rt></ruby>です。",
+        "terjemahan": "Jalan kaki ke stasiun 5 menit."
+    },
+    {
+        "id": "k23",
+        "kata": "図書館",
+        "furigana": "としょかん",
+        "arti": "Perpustakaan",
+        "kategori": "Tempat",
+        "contohKalimat": "<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。",
+        "terjemahan": "Saya membaca buku di perpustakaan."
+    },
+    {
+        "id": "k24",
+        "kata": "レストラン",
+        "furigana": "レストラン",
+        "arti": "Restoran",
+        "kategori": "Tempat",
+        "contohKalimat": "この<ruby>近<rt>ちか</rt></ruby>くにいい<ruby>店<rt>みせ</rt></ruby>がありますか。",
+        "terjemahan": "Apakah ada restoran bagus di dekat sini?"
+    },
+    {
+        "id": "k25",
+        "kata": "公園",
+        "furigana": "こうえん",
+        "arti": "Taman",
+        "kategori": "Tempat",
+        "contohKalimat": "<ruby>子供<rt>こども</rt></ruby>たちは<ruby>公園<rt>こうえん</rt></ruby>で<ruby>遊<rt>あそ</rt></ruby>びます。",
+        "terjemahan": "Anak-anak bermain di taman."
+    },
+    {
+        "id": "k26",
+        "kata": "会社",
+        "furigana": "かいしゃ",
+        "arti": "Perusahaan",
+        "kategori": "Tempat",
+        "contohKalimat": "<ruby>父<rt>ちち</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>東京<rt>とうきょう</rt></ruby>にあります。",
+        "terjemahan": "Perusahaan ayah saya ada di Tokyo."
+    },
+    {
+        "id": "k27",
+        "kata": "日本語",
+        "furigana": "にほんご",
+        "arti": "Bahasa Jepang",
+        "kategori": "Bahasa",
+        "contohKalimat": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+        "terjemahan": "Setiap hari saya belajar bahasa Jepang."
+    },
+    {
+        "id": "k28",
+        "kata": "英語",
+        "furigana": "えいご",
+        "arti": "Bahasa Inggris",
+        "kategori": "Bahasa",
+        "contohKalimat": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>英語<rt>えいご</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>です。",
+        "terjemahan": "Dia (perempuan) pandai bahasa Inggris."
+    },
+    {
+        "id": "k29",
+        "kata": "食べる",
+        "furigana": "たべる",
+        "arti": "Makan",
+        "kategori": "Kata Kerja",
+        "contohKalimat": "<ruby>朝<rt>あさ</rt></ruby><ruby>ご飯<rt>ごはん</rt></ruby>にパンを<ruby>食<rt>た</rt></ruby>べます。",
+        "terjemahan": "Makan roti untuk sarapan."
+    },
+    {
+        "id": "k30",
+        "kata": "飲む",
+        "furigana": "のむ",
+        "arti": "Minum",
+        "kategori": "Kata Kerja",
+        "contohKalimat": "<ruby>水<rt>みず</rt></ruby>をたくさん<ruby>飲<rt>の</rt></ruby>みます。",
+        "terjemahan": "Minum banyak air."
+    },
+    {
+        "id": "k31",
+        "kata": "行く",
+        "furigana": "いく",
+        "arti": "Pergi",
+        "kategori": "Kata Kerja",
+        "contohKalimat": "<ruby>明日<rt>あした</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+        "terjemahan": "Besok, saya akan pergi ke Tokyo."
+    },
+    {
+        "id": "k32",
+        "kata": "来る",
+        "furigana": "くる",
+        "arti": "Datang",
+        "kategori": "Kata Kerja",
+        "contohKalimat": "<ruby>友達<rt>ともだち</rt></ruby>が<ruby>家<rt>いえ</rt></ruby>に<ruby>来<rt>き</rt></ruby>ます。",
+        "terjemahan": "Teman saya datang ke rumah."
+    },
+    {
+        "id": "k33",
+        "kata": "見る",
+        "furigana": "みる",
+        "arti": "Melihat / menonton",
+        "kategori": "Kata Kerja",
+        "contohKalimat": "<ruby>毎晩<rt>まいばん</rt></ruby>テレビを<ruby>見<rt>み</rt></ruby>ます。",
+        "terjemahan": "Saya menonton TV setiap malam."
+    },
+    {
+        "id": "k34",
+        "kata": "聞く",
+        "furigana": "きく",
+        "arti": "Mendengar / bertanya",
+        "kategori": "Kata Kerja",
+        "contohKalimat": "<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>くのが<ruby>好<rt>す</rt></ruby>きです。",
+        "terjemahan": "Saya suka mendengarkan musik."
+    },
+    {
+        "id": "k35",
+        "kata": "話す",
+        "furigana": "はなす",
+        "arti": "Berbicara",
+        "kategori": "Kata Kerja",
+        "contohKalimat": "<ruby>先生<rt>せんせい</rt></ruby>と<ruby>日本語<rt>にほんご</rt></ruby>で<ruby>話<rt>はな</rt></ruby>します。",
+        "terjemahan": "Saya berbicara dengan guru dalam bahasa Jepang."
+    },
+    {
+        "id": "k36",
+        "kata": "読む",
+        "furigana": "よむ",
+        "arti": "Membaca",
+        "kategori": "Kata Kerja",
+        "contohKalimat": "<ruby>寝<rt>ね</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。",
+        "terjemahan": "Saya membaca buku sebelum tidur."
+    },
+    {
+        "id": "k37",
+        "kata": "書く",
+        "furigana": "かく",
+        "arti": "Menulis",
+        "kategori": "Kata Kerja",
+        "contohKalimat": "ノートに<ruby>名前<rt>なまえ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いてください。",
+        "terjemahan": "Tolong tulis nama di buku catatan."
+    },
+    {
+        "id": "k38",
+        "kata": "買う",
+        "furigana": "かう",
+        "arti": "Membeli",
+        "kategori": "Kata Kerja",
+        "contohKalimat": "スーパーで<ruby>果物<rt>くだもの</rt></ruby>を<ruby>買<rt>か</rt></ruby>います。",
+        "terjemahan": "Saya membeli buah di supermarket."
+    },
+    {
+        "id": "k39",
+        "kata": "会う",
+        "furigana": "あう",
+        "arti": "Bertemu",
+        "kategori": "Kata Kerja",
+        "contohKalimat": "<ruby>駅<rt>えき</rt></ruby>で<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会<rt>あ</rt></ruby>います。",
+        "terjemahan": "Saya bertemu teman di stasiun."
+    },
+    {
+        "id": "k40",
+        "kata": "寝る",
+        "furigana": "ねる",
+        "arti": "Tidur",
+        "kategori": "Kata Kerja",
+        "contohKalimat": "<ruby>毎晩<rt>まいばん</rt></ruby><ruby>十一時<rt>じゅういちじ</rt></ruby>に<ruby>寝<rt>ね</rt></ruby>ます。",
+        "terjemahan": "Saya tidur jam 11 setiap malam."
+    },
+    {
+        "id": "k41",
+        "kata": "起きる",
+        "furigana": "おきる",
+        "arti": "Bangun tidur",
+        "kategori": "Kata Kerja",
+        "contohKalimat": "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。",
+        "terjemahan": "Saya bangun jam 6 setiap pagi."
+    },
+    {
+        "id": "k42",
+        "kata": "働く",
+        "furigana": "はたらく",
+        "arti": "Bekerja",
+        "kategori": "Kata Kerja",
+        "contohKalimat": "<ruby>父<rt>ちち</rt></ruby>は<ruby>銀行<rt>ぎんこう</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いています。",
+        "terjemahan": "Ayah saya bekerja di bank."
+    },
+    {
+        "id": "k43",
+        "kata": "勉強する",
+        "furigana": "べんきょうする",
+        "arti": "Belajar",
+        "kategori": "Kata Kerja",
+        "contohKalimat": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+        "terjemahan": "Saya belajar bahasa Jepang setiap hari."
+    },
+    {
+        "id": "k44",
+        "kata": "大きい",
+        "furigana": "おおきい",
+        "arti": "Besar",
+        "kategori": "Kata Sifat",
+        "contohKalimat": "この<ruby>家<rt>いえ</rt></ruby>はとても<ruby>大<rt>おお</rt></ruby>きいです。",
+        "terjemahan": "Rumah ini sangat besar."
+    },
+    {
+        "id": "k45",
+        "kata": "小さい",
+        "furigana": "ちいさい",
+        "arti": "Kecil",
+        "kategori": "Kata Sifat",
+        "contohKalimat": "この<ruby>猫<rt>ねこ</rt></ruby>は<ruby>小<rt>ちい</rt></ruby>さいです。",
+        "terjemahan": "Kucing ini kecil."
+    },
+    {
+        "id": "k46",
+        "kata": "高い",
+        "furigana": "たかい",
+        "arti": "Tinggi / Mahal",
+        "kategori": "Kata Sifat",
+        "contohKalimat": "この<ruby>時計<rt>とけい</rt></ruby>は<ruby>高<rt>たか</rt></ruby>いです。",
+        "terjemahan": "Jam ini mahal."
+    },
+    {
+        "id": "k47",
+        "kata": "安い",
+        "furigana": "やすい",
+        "arti": "Murah",
+        "kategori": "Kata Sifat",
+        "contohKalimat": "この<ruby>店<rt>みせ</rt></ruby>の<ruby>果物<rt>くだもの</rt></ruby>は<ruby>安<rt>やす</rt></ruby>いです。",
+        "terjemahan": "Buah di toko ini murah."
+    },
+    {
+        "id": "k48",
+        "kata": "新しい",
+        "furigana": "あたらしい",
+        "arti": "Baru",
+        "kategori": "Kata Sifat",
+        "contohKalimat": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>車<rt>くるま</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。",
+        "terjemahan": "Saya membeli mobil baru."
+    },
+    {
+        "id": "k49",
+        "kata": "古い",
+        "furigana": "ふるい",
+        "arti": "Lama / Tua",
+        "kategori": "Kata Sifat",
+        "contohKalimat": "これは<ruby>古<rt>ふる</rt></ruby>い<ruby>本<rt>ほん</rt></ruby>です。",
+        "terjemahan": "Ini adalah buku lama."
+    },
+    {
+        "id": "k50",
+        "kata": "面白い",
+        "furigana": "おもしろい",
+        "arti": "Menarik",
+        "kategori": "Kata Sifat",
+        "contohKalimat": "この<ruby>映画<rt>えいが</rt></ruby>はとても<ruby>面白<rt>おもしろ</rt></ruby>いです。",
+        "terjemahan": "Film ini sangat menarik."
+    },
+    {
+        "id": "k51",
+        "kata": "楽しい",
+        "furigana": "たのしい",
+        "arti": "Menyenangkan",
+        "kategori": "Kata Sifat",
+        "contohKalimat": "<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>勉強<rt>べんきょう</rt></ruby>は<ruby>楽<rt>たの</rt></ruby>しいです。",
+        "terjemahan": "Belajar bahasa Jepang itu menyenangkan."
+    },
+    {
+        "id": "k52",
+        "kata": "忙しい",
+        "furigana": "いそがしい",
+        "arti": "Sibuk",
+        "kategori": "Kata Sifat",
+        "contohKalimat": "<ruby>今週<rt>こんしゅう</rt></ruby>はとても<ruby>忙<rt>いそが</rt></ruby>しいです。",
+        "terjemahan": "Minggu ini sangat sibuk."
+    },
+    {
+        "id": "k53",
+        "kata": "好き",
+        "furigana": "すき",
+        "arti": "Suka",
+        "kategori": "Kata Sifat-na",
+        "contohKalimat": "<ruby>私<rt>わたし</rt></ruby>は<ruby>音楽<rt>おんがく</rt></ruby>が<ruby>好<rt>す</rt></ruby>きです。",
+        "terjemahan": "Saya suka musik."
+    },
+    {
+        "id": "k54",
+        "kata": "元気",
+        "furigana": "げんき",
+        "arti": "Sehat / Semangat",
+        "kategori": "Kata Sifat-na",
+        "contohKalimat": "<ruby>今日<rt>きょう</rt></ruby>も<ruby>元気<rt>げんき</rt></ruby>です。",
+        "terjemahan": "Hari ini juga sehat-sehat saja."
+    },
+    {
+        "id": "k55",
+        "kata": "上手",
+        "furigana": "じょうず",
+        "arti": "Pandai / Mahir",
+        "kategori": "Kata Sifat-na",
+        "contohKalimat": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>料理<rt>りょうり</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>です。",
+        "terjemahan": "Dia pandai memasak."
+    },
+    {
+        "id": "k56",
+        "kata": "今日",
+        "furigana": "きょう",
+        "arti": "Hari ini",
+        "kategori": "Waktu",
+        "contohKalimat": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>暑<rt>あつ</rt></ruby>いです。",
+        "terjemahan": "Hari ini panas."
+    },
+    {
+        "id": "k57",
+        "kata": "明日",
+        "furigana": "あした",
+        "arti": "Besok",
+        "kategori": "Waktu",
+        "contohKalimat": "<ruby>明日<rt>あした</rt></ruby>、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。",
+        "terjemahan": "Besok, saya menonton film dengan teman."
+    },
+    {
+        "id": "k58",
+        "kata": "昨日",
+        "furigana": "きのう",
+        "arti": "Kemarin",
+        "kategori": "Waktu",
+        "contohKalimat": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>でした。",
+        "terjemahan": "Kemarin hujan."
+    },
+    {
+        "id": "k59",
+        "kata": "毎日",
+        "furigana": "まいにち",
+        "arti": "Setiap hari",
+        "kategori": "Waktu",
+        "contohKalimat": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>運動<rt>うんどう</rt></ruby>します。",
+        "terjemahan": "Saya berolahraga setiap hari."
+    },
+    {
+        "id": "k60",
+        "kata": "今",
+        "furigana": "いま",
+        "arti": "Sekarang",
+        "kategori": "Waktu",
+        "contohKalimat": "<ruby>今<rt>いま</rt></ruby><ruby>何時<rt>なんじ</rt></ruby>ですか。",
+        "terjemahan": "Sekarang jam berapa?"
+    },
+    {
+        "id": "k61",
+        "kata": "誰",
+        "furigana": "だれ",
+        "arti": "Siapa",
+        "kategori": "Kata Tanya",
+        "contohKalimat": "あの<ruby>人<rt>ひと</rt></ruby>は<ruby>誰<rt>だれ</rt></ruby>ですか。",
+        "terjemahan": "Orang itu siapa?"
+    },
+    {
+        "id": "k62",
+        "kata": "何",
+        "furigana": "なに",
+        "arti": "Apa",
+        "kategori": "Kata Tanya",
+        "contohKalimat": "これは<ruby>何<rt>なん</rt></ruby>ですか。",
+        "terjemahan": "Ini apa?"
+    },
+    {
+        "id": "k63",
+        "kata": "どこ",
+        "furigana": "どこ",
+        "arti": "Di mana",
+        "kategori": "Kata Tanya",
+        "contohKalimat": "トイレはどこですか。",
+        "terjemahan": "Toilet ada di mana?"
+    },
+    {
+        "id": "k64",
+        "kata": "いくら",
+        "furigana": "いくら",
+        "arti": "Berapa harga",
+        "kategori": "Kata Tanya",
+        "contohKalimat": "これはいくらですか。",
+        "terjemahan": "Ini harganya berapa?"
+    },
+    {
+        "id": "k65",
+        "kata": "大丈夫",
+        "furigana": "だいじょうぶ",
+        "arti": "Tidak apa-apa / Baik-baik saja",
+        "kategori": "Ungkapan",
+        "contohKalimat": "<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですか。",
+        "terjemahan": "Apakah kamu baik-baik saja?"
+    }
+]

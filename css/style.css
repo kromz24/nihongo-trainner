@@ -1,0 +1,69 @@
+/* Reset & Font Global */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Wadah Utama Aplikasi */
+.app-container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Kotak Huruf Jepang Besar */
+.huruf-box {
+    font-size: 80px;
+    font-weight: bold;
+    background-color: #eef2f5;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+    color: #2c3e50;
+}
+
+/* Area Input dan Tombol */
+.input-area {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+input[type="text"] {
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    width: 60%;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 16px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+/* Teks Feedback */
+#pesan-feedback {
+    font-weight: bold;
+    margin-top: 15px;
+}

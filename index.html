@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NihonGo Trainer - Personal Study Tool</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <h1>NihonGo Trainer 🇯🇵</h1>
+        <p>Solusi belajar Hiragana & Katakana dari Nol.</p>
+        
+        <hr>
+
+        <div id="hiragana-module">
+            <h2>Tebak Huruf Hiragana</h2>
+            
+            <div class="huruf-box" id="display-huruf">-</div>
+
+            <div class="input-area">
+                <input type="text" id="input-romaji" placeholder="Ketik romaji (misal: a)..." autocomplete="off">
+                <button id="btn-cek">Cek Jawaban</button>
+            </div>
+
+            <p id="pesan-feedback"></p>
+            <p id="skor-info">Skor Sesi Ini: <span id="skor-value">0</span></p>
+        </div>
+    </div>
+
+    <script src="js/storage.js"></script>
+    <script src="js/hiragana.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
